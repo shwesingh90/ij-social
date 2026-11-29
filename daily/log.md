@@ -38,3 +38,4 @@ One line per item, newest at the bottom:
 2026-11-28 | listing | https://investorjoint.com.au/rent/wa/furnissdale-6209/490-pinjarra-road-63 | Instagram: 18347678263261392 | LinkedIn: urn:li:share:7532214601825046529 | Facebook: 496241900236188_122187865328645456
 2026-11-28 | listing | https://investorjoint.com.au/rent/qld/mount-sheridan-4868/71-barnard-drive-61 | Instagram: 18182047126431253 | LinkedIn: urn:li:share:7532214961956270080 | Facebook: 496241900236188_122187865532645456
 2026-11-29 | blog | https://investorjoint.com.au/blog/unit-title-vs-company-title-investment-property | Instagram: 17893552959687196 | LinkedIn: urn:li:share:7532576639818436608 | Facebook: 496241900236188_122188014566645456
+2026-11-30 | blog | https://investorjoint.com.au/blog/trust-deed-amendment-cost-property | Instagram: 18173093563483995 | LinkedIn: urn:li:share:7532939229480267776 | Facebook: 496241900236188_122188169456645456
