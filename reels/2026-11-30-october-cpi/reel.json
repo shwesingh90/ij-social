@@ -1,0 +1,83 @@
+{
+  "slug": "2026-11-30-october-cpi",
+  "source": "ABS, Consumer Price Index, Australia, October 2026 (released 25 Nov 2026)",
+  "sources": [
+    {
+      "title": "ABS media release: CPI rose 4.9% in the year to October 2026",
+      "url": "https://www.abs.gov.au/media-centre/media-releases/cpi-rose-49-year-october-2026",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "ABS: Consumer Price Index, Australia, October 2026",
+      "url": "https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/consumer-price-index-australia/latest-release",
+      "date": "2026-11-25"
+    }
+  ],
+  "hook": {
+    "kicker": "Market update",
+    "line1": "Housing led inflation",
+    "accent": "in October.",
+    "sub": "ABS: CPI rose 4.9% in the year to October 2026."
+  },
+  "points": [
+    {
+      "title": "CPI up 4.9% over the year",
+      "body": "Up from 4.3% in the 12 months to September. ABS data, released 25 Nov 2026."
+    },
+    {
+      "title": "Housing up 6.4%",
+      "body": "The largest contributor to annual inflation, up from 5.2% to September."
+    },
+    {
+      "title": "Electricity up 25.2%",
+      "body": "Up from 12.8% to September. Commonwealth electricity rebates are no longer in place."
+    },
+    {
+      "title": "New dwellings up 5.1%",
+      "body": "Builders passed on higher materials and labour costs. Up from 4.7% to September."
+    }
+  ],
+  "outro": {
+    "line1": "Track every property",
+    "accent": "in one place.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Housing was the biggest driver of inflation in October. Here's what the latest figures from the Australian Bureau of Statistics show.",
+    "Consumer prices rose 4.9 per cent in the year to October, up from 4.3 per cent in the year to September.",
+    "Housing was the largest contributor, up 6.4 per cent over the year, from 5.2 per cent to September.",
+    "Electricity rose 25.2 per cent over the year, as Commonwealth electricity rebates are no longer in place.",
+    "And new dwelling prices rose 5.1 per cent, as builders passed on higher materials and labour costs.",
+    "Track every property in one place. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-11-30",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Monday market update. Rents figure skipped: could not verify it verbatim on the source page.",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav",
+    "vo-5.wav"
+  ],
+  "voice_name": "bf_emma"
+}
