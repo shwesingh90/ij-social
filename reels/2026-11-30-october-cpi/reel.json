@@ -51,23 +51,23 @@
     "Track every property in one place. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-11-30",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 18206660587335332"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 1042711182185959, post 496241900236188_122188212422645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: account not authorised for video publishing scope; reconnect TikTok Organic in Windsor and allow video publishing"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "YouTube rate-limited the upload; retry was blocked in this run. Check YouTube Studio before retrying next run"
     }
   },
   "notes": "Monday market update. Rents figure skipped: could not verify it verbatim on the source page.",
