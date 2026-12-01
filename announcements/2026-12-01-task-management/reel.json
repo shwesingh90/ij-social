@@ -57,11 +57,11 @@
     },
     "youtube": {
       "status": "failed",
-      "result": "YouTube rate-limited the upload twice (27 Nov); retry on the next run"
+      "result": "YouTube rate-limited the upload again on 1 Dec (2 tries, also 2 on 27 Nov); check YouTube Studio, retry next run"
     },
     "tiktok": {
       "status": "failed",
-      "result": "TikTok: video publishing scope not authorised; reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2"
+      "result": "TikTok: video publishing scope still not authorised (retried 1 Dec); reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2"
     }
   },
   "narration": [
