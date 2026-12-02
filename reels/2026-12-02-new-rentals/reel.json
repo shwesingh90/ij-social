@@ -1,0 +1,76 @@
+{
+  "slug": "2026-12-02-new-rentals",
+  "kind": "listings",
+  "source": "daily/ listing posts: https://investorjoint.com.au/rent/wa/furnissdale-6209/490-pinjarra-road-63, https://investorjoint.com.au/rent/qld/mount-sheridan-4868/71-barnard-drive-61",
+  "hook": {
+    "kicker": "New rentals",
+    "line1": "Fresh rentals,",
+    "accent": "just listed.",
+    "sub": "2 new rentals on InvestorJoint this week."
+  },
+  "points": [
+    {
+      "photo": "listing-1.jpg",
+      "tag": "For rent \u00b7 WA",
+      "title": "Furnissdale",
+      "body": "$560 per week",
+      "url": "https://investorjoint.com.au/rent/wa/furnissdale-6209/490-pinjarra-road-63",
+      "beds": 2,
+      "baths": 2,
+      "parking": null
+    },
+    {
+      "photo": "listing-2.jpg",
+      "tag": "For rent \u00b7 QLD",
+      "title": "Mount Sheridan",
+      "body": "$650 per week",
+      "url": "https://investorjoint.com.au/rent/qld/mount-sheridan-4868/71-barnard-drive-61",
+      "beds": 3,
+      "baths": 1,
+      "parking": 2
+    }
+  ],
+  "outro": {
+    "line1": "Like one?",
+    "accent": "Enquire today.",
+    "cta": "Browse rentals",
+    "url": "investorjoint.com.au/rent"
+  },
+  "listings": [
+    "https://investorjoint.com.au/rent/wa/furnissdale-6209/490-pinjarra-road-63",
+    "https://investorjoint.com.au/rent/qld/mount-sheridan-4868/71-barnard-drive-61"
+  ],
+  "narration": [
+    "Looking for a rental? Here are the newest homes on InvestorJoint this week.",
+    "In Furnissdale, Western Australia: two bedrooms and two bathrooms, for five hundred and sixty dollars a week.",
+    "In Mount Sheridan, Queensland: three bedrooms, one bathroom and parking for two, for six hundred and fifty dollars a week.",
+    "Like one? Enquire today at InvestorJoint dot com dot A U, slash rent."
+  ],
+  "publish_on": "2026-12-02",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav"
+  ],
+  "voice_name": "bf_emma"
+}
