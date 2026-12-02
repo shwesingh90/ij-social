@@ -2,7 +2,7 @@
   "slug": "2026-12-03-leases",
   "topic": "leases",
   "publish_on": "2026-12-03",
-  "status": "ready",
+  "status": "posted",
   "instagram": {
     "slides": [
       "ig-1.jpg",
@@ -12,14 +12,14 @@
       "ig-5.jpg"
     ],
     "caption_file": "caption-instagram.txt",
-    "status": "ready",
-    "result": ""
+    "status": "posted",
+    "result": "media id 17974374579204691"
   },
   "linkedin": {
     "image": "li.jpg",
     "caption_file": "caption-linkedin.txt",
-    "status": "ready",
-    "result": ""
+    "status": "posted",
+    "result": "urn:li:share:7534014005107924993"
   },
   "facebook": {
     "photos": [
@@ -30,8 +30,8 @@
       "ig-5.jpg"
     ],
     "caption_file": "caption-linkedin.txt",
-    "status": "ready",
-    "result": ""
+    "status": "posted",
+    "result": "post id 496241900236188_122188544684645456"
   },
   "notes": "No screenshots in assets/, so the leases list and rooming-house leases are simplified HTML mocks labelled 'Sample data' with generic values (Property 1-4, Room 1-3, initials, sample start dates, Active/Ended status)."
 }
