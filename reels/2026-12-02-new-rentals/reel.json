@@ -11,7 +11,7 @@
   "points": [
     {
       "photo": "listing-1.jpg",
-      "tag": "For rent \u00b7 WA",
+      "tag": "For rent · WA",
       "title": "Furnissdale",
       "body": "$560 per week",
       "url": "https://investorjoint.com.au/rent/wa/furnissdale-6209/490-pinjarra-road-63",
@@ -21,7 +21,7 @@
     },
     {
       "photo": "listing-2.jpg",
-      "tag": "For rent \u00b7 QLD",
+      "tag": "For rent · QLD",
       "title": "Mount Sheridan",
       "body": "$650 per week",
       "url": "https://investorjoint.com.au/rent/qld/mount-sheridan-4868/71-barnard-drive-61",
@@ -47,23 +47,23 @@
     "Like one? Enquire today at InvestorJoint dot com dot A U, slash rent."
   ],
   "publish_on": "2026-12-02",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 18001407255047672"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 1851466832838298, post 496241900236188_122188470854645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: video publishing scope not authorised; reconnect TikTok Organic in Windsor and allow video publishing"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "YouTube rate-limited the upload; retry after 60s was blocked in this run. Check YouTube Studio before retrying next run"
     }
   },
   "voice": [
@@ -72,5 +72,6 @@
     "vo-2.wav",
     "vo-3.wav"
   ],
-  "voice_name": "bf_emma"
+  "voice_name": "bf_emma",
+  "notes": "Wednesday new-rentals reel (2 listings). Furnissdale beds/baths taken from the listing headline (2 bed, 2 bath)."
 }
