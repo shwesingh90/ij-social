@@ -34,23 +34,23 @@
     "Read the full guide on our blog. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-04",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 18137364631779453"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 2269326643799192, post 496241900236188_122188698020645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: video publishing scope not authorised; reconnect TikTok Organic in Windsor and allow video publishing"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "Windsor's daily YouTube upload capacity used up (resets midnight Pacific); not retried. Retry next run"
     }
   },
   "voice": [
@@ -60,5 +60,6 @@
     "vo-3.wav",
     "vo-4.wav"
   ],
-  "voice_name": "bf_emma"
+  "voice_name": "bf_emma",
+  "notes": "Friday blog tip reel from the 3 Dec 2026 valuation vs appraisal article. Hook shortened to \"Which number / do you trust?\" after the first still showed the longer hook overlapping the sub line."
 }
