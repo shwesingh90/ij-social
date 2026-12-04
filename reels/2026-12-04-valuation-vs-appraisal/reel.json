@@ -1,0 +1,64 @@
+{
+  "slug": "2026-12-04-valuation-vs-appraisal",
+  "source": "https://investorjoint.com.au/blog/property-valuation-vs-appraisal-investors",
+  "hook": {
+    "kicker": "Valuations",
+    "line1": "Which number",
+    "accent": "do you trust?",
+    "sub": "Bank, agent and rental numbers each answer a different question."
+  },
+  "points": [
+    {
+      "title": "Borrowing? Use the bank's number",
+      "body": "Lenders set your LVR off their own valuer's figure, not your estimate."
+    },
+    {
+      "title": "Selling? Read appraisals as a range",
+      "body": "Get three from agents who sold nearby and ask for the comparable sales behind them."
+    },
+    {
+      "title": "Insuring? Use rebuild cost",
+      "body": "Building insurance covers the cost to rebuild, not land plus building market value."
+    }
+  ],
+  "outro": {
+    "line1": "Read the full guide",
+    "accent": "on our blog.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Bank valuation or agent appraisal: which property value should you actually trust? Here are three takeaways.",
+    "Borrowing or refinancing? The bank's valuation counts, because lenders set your loan to value ratio off their own valuer's figure.",
+    "Selling? Treat agent appraisals as a range. Get three from agents who sold nearby, and ask for their comparable sales.",
+    "Insuring? Use neither. Building insurance covers the cost to rebuild, not the market value of the land and building.",
+    "Read the full guide on our blog. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-04",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav"
+  ],
+  "voice_name": "bf_emma"
+}
