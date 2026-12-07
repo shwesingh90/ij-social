@@ -42,3 +42,4 @@ One line per item, newest at the bottom:
 2026-12-01 | blog | https://investorjoint.com.au/blog/capital-gains-tax-property-smsf | Instagram: 18002643449825476 | LinkedIn: urn:li:share:7533301592133910528 | Facebook: 496241900236188_122188304126645456
 2026-12-02 | blog | https://investorjoint.com.au/blog/ending-tenancy-landlord-notice-periods-valid-grounds | Instagram: 18090514520309163 | LinkedIn: urn:li:share:7533664015365988352 | Facebook: 496241900236188_122188423766645456
 2026-12-04 | blog | https://investorjoint.com.au/blog/property-valuation-vs-appraisal-investors | Instagram: 18224203939355519 | LinkedIn: urn:li:share:7534388681638322176 | Facebook: 496241900236188_122188658660645456
+2026-12-08 | blog | https://investorjoint.com.au/blog/owner-occupier-to-investor-loan-conversion | Instagram: 18118223035846163 | LinkedIn: urn:li:share:7535838258061197312 | Facebook: 496241900236188_122189116382645456
