@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-07-november-home-values",
+  "source": "Cotality Home Value Index, December 2026 edition (November results, released 1 Dec 2026)",
+  "sources": [
+    {
+      "title": "Cotality monthly Home Value Index, December 2026: Australian home values post largest decline in at least 40 years",
+      "url": "https://discover.cotality.com/hubfs/Article-Reports/COTALITY%20HVI%20DEC%202026%20FINAL.pdf",
+      "date": "2026-12-01"
+    }
+  ],
+  "hook": {
+    "kicker": "Market update",
+    "line1": "Home values fell",
+    "accent": "1.7% in November.",
+    "sub": "Cotality: the largest housing downturn in records back to the mid-1980s."
+  },
+  "points": [
+    {
+      "title": "8.5% below the peak",
+      "body": "National values are down 8.5% from April 2026, around $81,000 off the median dwelling."
+    },
+    {
+      "title": "Capitals led the fall",
+      "body": "Capitals down 1.9% in November. Brisbane -3.0%, Perth -2.5%, Sydney -2.0%."
+    },
+    {
+      "title": "Rents up just 0.1%",
+      "body": "National rents rose 0.1% in November. The annual trend has eased to 4.7%."
+    },
+    {
+      "title": "Yields at 3.99%",
+      "body": "The national gross rental yield is at its highest level since 2019."
+    }
+  ],
+  "outro": {
+    "line1": "Track every property",
+    "accent": "in one place.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Australian home values fell 1.7 per cent in November. Cotality says it's the largest housing downturn in records going back to the mid nineteen-eighties.",
+    "National home values are now 8.5 per cent below their April peak, wiping around eighty-one thousand dollars from the median dwelling value.",
+    "Capital cities led the fall, down 1.9 per cent in November, with Brisbane down three per cent, Perth 2.5 per cent and Sydney two per cent.",
+    "Rents rose just 0.1 per cent in November, and the annual trend has eased to 4.7 per cent.",
+    "And at 3.99 per cent, the national gross rental yield is at its highest level since 2019.",
+    "Track every property in one place. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-07",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Monday market update. RBA December decision is 8 Dec, after this run, so not covered.",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav",
+    "vo-5.wav"
+  ],
+  "voice_name": "bf_emma"
+}
