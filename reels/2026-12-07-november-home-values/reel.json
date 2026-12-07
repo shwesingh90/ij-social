@@ -46,23 +46,23 @@
     "Track every property in one place. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-07",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 18021806666745237"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 2646313569171362, post 496241900236188_122189024354645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: video publishing scope not authorised; reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2 and allow video publishing"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "Windsor's daily YouTube upload capacity used up (resets midnight Pacific); retry next run"
     }
   },
   "notes": "Monday market update. RBA December decision is 8 Dec, after this run, so not covered.",

@@ -5,3 +5,4 @@
 - 2026-11-30 october-cpi (market update, ABS CPI Oct 2026): Instagram 18206660587335332; Facebook 496241900236188_122188212422645456; TikTok failed (publishing scope not authorised); YouTube failed (rate-limited, retry blocked)
 - 2026-12-02 new-rentals (2 listings, Furnissdale WA + Mount Sheridan QLD): Instagram 18001407255047672; Facebook 496241900236188_122188470854645456; TikTok failed (publishing scope not authorised); YouTube failed (rate-limited, retry blocked)
 - 2026-12-04 valuation-vs-appraisal (blog tip): Instagram 18137364631779453; Facebook 496241900236188_122188698020645456; TikTok failed (publishing scope not authorised); YouTube failed (Windsor daily upload capacity used up)
+- 2026-12-07 november-home-values (market update, Cotality HVI Dec 2026): Instagram 18021806666745237; Facebook 496241900236188_122189024354645456; TikTok failed (publishing scope not authorised); YouTube failed (Windsor daily upload capacity used up)
