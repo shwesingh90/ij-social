@@ -57,7 +57,7 @@
     },
     "youtube": {
       "status": "failed",
-      "result": "YouTube rate-limited the upload again on 1 Dec (2 tries, also 2 on 27 Nov); check YouTube Studio, retry next run"
+      "result": "Retried 8 Dec: Windsor allows 1 YouTube upload a day for this team (resets midnight Pacific) and it was used by the 2026-12-08 post. Earlier \"rate-limited\" failures were likely this limit. Retry on a day with no other upload."
     },
     "tiktok": {
       "status": "failed",
