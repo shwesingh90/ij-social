@@ -1,0 +1,19 @@
+Tenant bills for self-managing landlords are now live in InvestorJoint.
+
+If you manage your own rental, billing a tenant for water or a repair usually means a spreadsheet, a bank app and a string of emails. Now it all sits next to the lease it belongs to.
+
+What it does:
+1. Bill your tenant directly: the bill, email and PDF carry your name and bank details, with the bill number as the reference
+2. Part payments, each recorded on its own date, with the bill staying open until it's paid in full
+3. Reduce, waive or refund a sent bill, with a reason your tenant sees; they're emailed every change
+4. Credit against rent on leases paid by bank transfer or BPAY, used up when you record the rent
+5. Upcoming lists what your tenants owe you, late bills first
+6. Record rent yourself on the leases you manage, with a choice to email a receipt when the rent is from more than a week ago
+
+Also new this week:
+• Investors can now see every email sent about their own properties, including rent receipts, in System logs
+• NSW leases now include the Tenant Information Statement before the tenant signs, and in the signed lease
+
+Your first property is free: investorjoint.com.au
+
+#PropertyInvestor #Landlord #PropTech #RealEstateAustralia

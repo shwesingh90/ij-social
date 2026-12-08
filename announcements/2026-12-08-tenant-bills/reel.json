@@ -1,0 +1,90 @@
+{
+  "slug": "2026-12-08-tenant-bills",
+  "source": "ijapp backlog U338, U340, U342, U343, U344, U345 (tenant bills and rent tools for self-managing investors), deployed to prod 2-3 Dec 2026, no switch; runners-up U341 (investor email log, deployed 3 Dec) and U358 (NSW Tenant Information Statement, live 6 Dec)",
+  "hook": {
+    "kicker": "New: Tenant bills",
+    "line1": "Self-managing?",
+    "accent": "Bill tenants properly.",
+    "sub": "Tenant bills for self-managing landlords are live in InvestorJoint."
+  },
+  "points": [
+    {
+      "title": "Bill your tenant directly",
+      "body": "Your name and bank details on the bill, with the bill number as the reference."
+    },
+    {
+      "title": "Part payments, handled",
+      "body": "Record each payment on its own date. The bill stays open until it's paid in full."
+    },
+    {
+      "title": "Reduce, waive or refund",
+      "body": "Change a sent bill with a reason your tenant sees. They're emailed every change."
+    },
+    {
+      "title": "Credit against rent",
+      "body": "For rent paid by bank transfer or BPAY, used up when you record the rent."
+    },
+    {
+      "title": "See who owes you",
+      "body": "Upcoming lists what your tenants owe you, late bills first."
+    }
+  ],
+  "outro": {
+    "line1": "Every dollar",
+    "accent": "accounted for.",
+    "cta": "Your first property is free"
+  },
+  "publish_on": "2026-12-08",
+  "status": "ready",
+  "features": [
+    "U338",
+    "U340",
+    "U342",
+    "U343",
+    "U344",
+    "U345",
+    "U341",
+    "U358"
+  ],
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    },
+    "linkedin": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "narration": [
+    "Manage your own rental? Now you can bill your tenant properly. Tenant bills for self-managing landlords are live in InvestorJoint.",
+    "Bill your tenant directly. The bill, the email and the PDF carry your name and your bank details, with the bill number as the reference.",
+    "Part payments are handled. Record each one on its own date, and the bill stays open until it's paid in full.",
+    "Need to change a bill? Reduce it, waive it or record a refund, with a reason your tenant sees. They're emailed every change.",
+    "Give your tenant a credit against rent. When they pay by bank transfer or B PAY, it's used up as you record the rent.",
+    "And see who owes you at a glance. Upcoming lists what your tenants owe you, late bills first.",
+    "Every dollar accounted for. Your first property is free, at InvestorJoint dot com dot A U."
+  ],
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav",
+    "vo-5.wav",
+    "vo-6.wav"
+  ],
+  "voice_name": "bf_emma"
+}
