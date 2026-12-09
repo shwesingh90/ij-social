@@ -44,3 +44,5 @@ One line per item, newest at the bottom:
 2026-12-04 | blog | https://investorjoint.com.au/blog/property-valuation-vs-appraisal-investors | Instagram: 18224203939355519 | LinkedIn: urn:li:share:7534388681638322176 | Facebook: 496241900236188_122188658660645456
 2026-12-08 | blog | https://investorjoint.com.au/blog/owner-occupier-to-investor-loan-conversion | Instagram: 18118223035846163 | LinkedIn: urn:li:share:7535838258061197312 | Facebook: 496241900236188_122189116382645456
 2026-12-10 | listing | https://investorjoint.com.au/rent/qld/kirwan-4817/647-ross-river-road-70 | Instagram: skipped (tenant restriction: "Sorry no couples") | LinkedIn: skipped (tenant restriction) | Facebook: skipped (tenant restriction)
+2026-12-10 | blog | https://investorjoint.com.au/blog/foreign-investor-property-rules-australia | Instagram: 17990166704891774 | LinkedIn: urn:li:share:7536563219910492160 | Facebook: 496241900236188_122189327402645456
+2026-12-10 | blog | https://investorjoint.com.au/blog/short-term-rental-regulations-by-state | Instagram: 18117678080174382 | LinkedIn: urn:li:share:7536564124214927360 | Facebook: 496241900236188_122189327654645456
