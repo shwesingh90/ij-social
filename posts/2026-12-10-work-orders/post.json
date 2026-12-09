@@ -2,7 +2,7 @@
   "slug": "2026-12-10-work-orders",
   "topic": "work orders",
   "publish_on": "2026-12-10",
-  "status": "ready",
+  "status": "posted",
   "instagram": {
     "slides": [
       "ig-1.jpg",
@@ -12,14 +12,14 @@
       "ig-5.jpg"
     ],
     "caption_file": "caption-instagram.txt",
-    "status": "ready",
-    "result": null
+    "status": "posted",
+    "result": "media id 17997091179055288"
   },
   "linkedin": {
     "image": "li.jpg",
     "caption_file": "caption-linkedin.txt",
-    "status": "ready",
-    "result": null
+    "status": "posted",
+    "result": "urn:li:share:7536550319464304641"
   },
   "facebook": {
     "photos": [
@@ -30,8 +30,8 @@
       "ig-5.jpg"
     ],
     "caption_file": "caption-linkedin.txt",
-    "status": "ready",
-    "result": null
+    "status": "posted",
+    "result": "post id 496241900236188_122189323694645456"
   },
   "notes": "No screenshots in assets/, so the work-order list and new-work-order form are simplified HTML mocks labelled 'Sample data' with generic values (Property 1-4, Room 2, generic jobs, Open/Done status). Only property, job and open/done status are shown."
 }
