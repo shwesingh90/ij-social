@@ -1,0 +1,71 @@
+{
+  "slug": "2026-12-09-inspections",
+  "kind": "feature",
+  "source": "reels/features.md row 2 (Property inspections)",
+  "hook": {
+    "kicker": "Inspections",
+    "line1": "Still doing inspections",
+    "accent": "on a clipboard?",
+    "sub": "Run every one, for every property, from one list."
+  },
+  "points": [
+    {
+      "title": "Create it",
+      "body": "Pick the property and lease: incoming, ongoing or end of lease."
+    },
+    {
+      "title": "Walk through, room by room",
+      "body": "Rate each room's condition and cleanliness. Add notes and photos."
+    },
+    {
+      "title": "Complete it",
+      "body": "Mark it done and download the report."
+    },
+    {
+      "title": "Move-in vs move-out",
+      "body": "End-of-lease uses the same rooms as the incoming, side by side."
+    }
+  ],
+  "outro": {
+    "line1": "Clean records,",
+    "accent": "no clipboard.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Still doing property inspections on a clipboard? With InvestorJoint, you run every one, for every property, from one list.",
+    "First, create it. Pick the property and the lease, then choose incoming, ongoing or end of lease.",
+    "Then walk through, room by room. Rate each room's condition and cleanliness, and add notes and photos.",
+    "When you're finished, mark it complete and download the report.",
+    "And at the end of the lease, the inspection uses the same rooms as the incoming one, so you can compare them side by side.",
+    "Clean records, no clipboard. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-09",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav",
+    "vo-5.wav"
+  ],
+  "voice_name": "bf_emma"
+}
