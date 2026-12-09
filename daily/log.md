@@ -43,3 +43,4 @@ One line per item, newest at the bottom:
 2026-12-02 | blog | https://investorjoint.com.au/blog/ending-tenancy-landlord-notice-periods-valid-grounds | Instagram: 18090514520309163 | LinkedIn: urn:li:share:7533664015365988352 | Facebook: 496241900236188_122188423766645456
 2026-12-04 | blog | https://investorjoint.com.au/blog/property-valuation-vs-appraisal-investors | Instagram: 18224203939355519 | LinkedIn: urn:li:share:7534388681638322176 | Facebook: 496241900236188_122188658660645456
 2026-12-08 | blog | https://investorjoint.com.au/blog/owner-occupier-to-investor-loan-conversion | Instagram: 18118223035846163 | LinkedIn: urn:li:share:7535838258061197312 | Facebook: 496241900236188_122189116382645456
+2026-12-10 | listing | https://investorjoint.com.au/rent/qld/kirwan-4817/647-ross-river-road-70 | Instagram: skipped (tenant restriction: "Sorry no couples") | LinkedIn: skipped (tenant restriction) | Facebook: skipped (tenant restriction)

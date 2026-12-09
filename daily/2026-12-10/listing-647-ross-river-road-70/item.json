@@ -1,0 +1,22 @@
+{
+  "kind": "listing",
+  "url": "https://investorjoint.com.au/rent/qld/kirwan-4817/647-ross-river-road-70",
+  "headline": "647 Ross River Road - Room 08",
+  "suburb": "Kirwan",
+  "state": "QLD",
+  "postcode": "4817",
+  "rentPerWeek": 200,
+  "available": "5 Jan 2027",
+  "bond": "2 weeks",
+  "beds": 1,
+  "baths": 1,
+  "parking": 0,
+  "pets": "Not allowed",
+  "furnished": "Yes",
+  "datePosted": "2026-12-09",
+  "inStock": true,
+  "photoUrl": "https://investorjoint.com.au/api/rent-api/img/70/2287/1280.jpg",
+  "description": "Room for rent in Kirwan (1 rooms available at the moment) $200 per week, includes power and unlimited wifi. 4 weeks bond and 1 week rent in advance Air conditioned and fully furnished with built in wardrobe. Walking distance to the willows shopping center and bus stop is across from the house. 12 mins drive to JCU. PM for further details and/or to arrange inspection. Sorry no couples or pet. Available now Minimum 6 months stay required. Thanks Rooms Room 8: $200 per week (bills included) Listed by Elina & Co Real Estate Search filters, the map and online applications need JavaScript. The listings above are available without it.",
+  "roomRental": true,
+  "skip": "tenant restriction in listing text (\"Sorry no couples\")"
+}
