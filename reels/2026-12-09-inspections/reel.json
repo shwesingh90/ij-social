@@ -40,23 +40,23 @@
     "Clean records, no clipboard. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-09",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 17921090364265027"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 3791703420977171, post 496241900236188_122189257538645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: video publishing scope not authorised; reconnect TikTok Organic in Windsor via the publishing link (https://onboard.windsor.ai/app/tiktok_organic_v2) and allow video publishing"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video YguhMA2Hsto (public)"
     }
   },
   "voice": [
@@ -67,5 +67,6 @@
     "vo-4.wav",
     "vo-5.wav"
   ],
-  "voice_name": "bf_emma"
+  "voice_name": "bf_emma",
+  "notes": "Wednesday feature reel (no new listings since 2026-12-02): features.md row 2, Property inspections."
 }

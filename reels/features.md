@@ -5,7 +5,7 @@ The Wednesday reel (only in a week with no new rental listings) takes the first 
 | # | Feature | Angle (what the reel says) | Status |
 |---|---------|----------------------------|--------|
 | 1 | Rent collection dashboard | One glance: overdue + amount outstanding, due this week, received in 30 days, top priorities to chase | done: 2026-11-27-rent-collection |
-| 2 | Property inspections | Incoming / ongoing / end-of-lease; create → walk through room by room → complete + report | todo |
+| 2 | Property inspections | Incoming / ongoing / end-of-lease; create → walk through room by room → complete + report | done: 2026-12-09-inspections |
 | 3 | Rooming houses | Each room its own rental: separate lease, separate rent, room details | todo |
 | 4 | Leases in one place | Every lease against its property and tenant, start dates and status, linked to rent and inspections | todo |
 | 5 | Work orders | Log a maintenance job against a property, track it to done | todo |
