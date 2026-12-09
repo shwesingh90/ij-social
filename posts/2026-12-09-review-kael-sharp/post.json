@@ -2,6 +2,27 @@
   "slug": "2026-12-09-review-kael-sharp",
   "topic": "google-review-thank-you",
   "publish_on": "2026-12-09",
-  "status": "ready",
-  "notes": "One-off thank-you for Kael Sharp's 5-star Google review (9 Dec 2026). Shwe confirmed tagging @kaelsharprw on Instagram. Initials used instead of reviewer photo."
+  "status": "posted",
+  "notes": "One-off thank-you for Kael Sharp's 5-star Google review (9 Dec 2026). Shwe confirmed tagging @kaelsharprw on Instagram. Initials used instead of reviewer photo.",
+  "instagram": {
+    "image": "ig-1.jpg",
+    "caption_file": "caption-instagram.txt",
+    "user_tags": [
+      "kaelsharprw"
+    ],
+    "status": "posted",
+    "result": "media id 18158878381612572"
+  },
+  "facebook": {
+    "image": "ig-1.jpg",
+    "caption_file": "caption-linkedin.txt",
+    "status": "posted",
+    "result": "post id 496241900236188_122189234600645456"
+  },
+  "linkedin": {
+    "image": "li.jpg",
+    "caption_file": "caption-linkedin.txt",
+    "status": "posted",
+    "result": "urn:li:share:7536240817041051648"
+  }
 }
