@@ -1,0 +1,64 @@
+{
+  "slug": "2026-12-11-short-stay-rules",
+  "source": "https://investorjoint.com.au/blog/short-term-rental-regulations-by-state",
+  "hook": {
+    "kicker": "Short-stay rules",
+    "line1": "Planning a short stay?",
+    "accent": "Check 3 layers.",
+    "sub": "Australia has no single short-term rental law. Here's what to check first."
+  },
+  "points": [
+    {
+      "title": "State, council and strata all apply",
+      "body": "Strata by-laws can still block a property that's fine at state level."
+    },
+    {
+      "title": "Sydney caps non-hosted at 180 days",
+      "body": "In Greater Sydney, non-hosted letting is capped at 180 days a year. Byron Shire: 90."
+    },
+    {
+      "title": "Short-stay income is taxable",
+      "body": "Claim only for days genuinely available to rent. GST registration from A$75,000 turnover."
+    }
+  ],
+  "outro": {
+    "line1": "Read the full guide",
+    "accent": "on our blog.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Thinking of turning your investment property into a short stay? Australia has no single law, so here are three things to check first.",
+    "State, council and strata rules all apply. A property can be fine at state level and still be blocked by a strata by-law.",
+    "In Greater Sydney, non-hosted short-term letting is capped at one hundred and eighty days a year. In Byron Shire, it's ninety.",
+    "Short-stay income is taxable. Claim deductions only for days it's genuinely available to rent, and register for GST once turnover reaches seventy-five thousand dollars.",
+    "Read the full guide on our blog. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-11",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav"
+  ],
+  "voice_name": "bf_emma"
+}
