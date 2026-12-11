@@ -7,3 +7,4 @@
 - 2026-12-04 valuation-vs-appraisal (blog tip): Instagram 18137364631779453; Facebook 496241900236188_122188698020645456; TikTok failed (publishing scope not authorised); YouTube failed (Windsor daily upload capacity used up)
 - 2026-12-07 november-home-values (market update, Cotality HVI Dec 2026): Instagram 18021806666745237; Facebook 496241900236188_122189024354645456; TikTok failed (publishing scope not authorised); YouTube failed (Windsor daily upload capacity used up)
 - 2026-12-09 inspections (feature, row 2; no new listings this week): Instagram 17921090364265027; Facebook 496241900236188_122189257538645456; YouTube YguhMA2Hsto; TikTok failed (publishing scope not authorised)
+- 2026-12-11 short-stay-rules (blog tip): Instagram 18101926628119232; Facebook 496241900236188_122189454308645456; YouTube lBE76YCYfCo; TikTok failed (publishing scope not authorised)

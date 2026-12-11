@@ -34,23 +34,23 @@
     "Read the full guide on our blog. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-11",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 18101926628119232"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 2756664958065099, post 496241900236188_122189454308645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: video publishing scope not authorised; reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2 and allow video publishing"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video lBE76YCYfCo"
     }
   },
   "voice": [
@@ -60,5 +60,6 @@
     "vo-3.wav",
     "vo-4.wav"
   ],
-  "voice_name": "bf_emma"
+  "voice_name": "bf_emma",
+  "notes": "Friday blog tip reel from the 9 Dec 2026 short-term rental rules article. Point 1 body reworded after the first still showed an orphaned 'law.' after a hyphen break."
 }
