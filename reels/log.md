@@ -8,3 +8,4 @@
 - 2026-12-07 november-home-values (market update, Cotality HVI Dec 2026): Instagram 18021806666745237; Facebook 496241900236188_122189024354645456; TikTok failed (publishing scope not authorised); YouTube failed (Windsor daily upload capacity used up)
 - 2026-12-09 inspections (feature, row 2; no new listings this week): Instagram 17921090364265027; Facebook 496241900236188_122189257538645456; YouTube YguhMA2Hsto; TikTok failed (publishing scope not authorised)
 - 2026-12-11 short-stay-rules (blog tip): Instagram 18101926628119232; Facebook 496241900236188_122189454308645456; YouTube lBE76YCYfCo; TikTok failed (publishing scope not authorised)
+- 2026-12-14 rba-december-hold (market update, RBA decision 8 Dec 2026, cash rate held at 4.85%): Instagram 18112937615288403; Facebook 496241900236188_122189759468645456; YouTube VcE9-01C-3k; TikTok failed (publishing scope not authorised)

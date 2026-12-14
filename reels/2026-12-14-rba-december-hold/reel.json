@@ -21,7 +21,7 @@
     },
     {
       "title": "Inflation still elevated",
-      "body": "Above 3% for most of 2027, back in the 2\u20133% target band late in 2027."
+      "body": "Above 3% for most of 2027, back in the 2–3% target band late in 2027."
     },
     {
       "title": "Housing has weakened",
@@ -46,23 +46,23 @@
     "Track every property in one place. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-14",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 18112937615288403"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 1572291594706850, post 496241900236188_122189759468645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: video publishing scope not authorised; reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2 and allow video publishing (not retried: same auth error)"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video VcE9-01C-3k"
     }
   },
   "notes": "Monday market update: RBA December 2026 decision (8 Dec).",
