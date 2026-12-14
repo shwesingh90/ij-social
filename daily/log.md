@@ -47,3 +47,4 @@ One line per item, newest at the bottom:
 2026-12-10 | blog | https://investorjoint.com.au/blog/foreign-investor-property-rules-australia | Instagram: 17990166704891774 | LinkedIn: urn:li:share:7536563219910492160 | Facebook: 496241900236188_122189327402645456
 2026-12-10 | blog | https://investorjoint.com.au/blog/short-term-rental-regulations-by-state | Instagram: 18117678080174382 | LinkedIn: urn:li:share:7536564124214927360 | Facebook: 496241900236188_122189327654645456
 2026-12-12 | blog | https://investorjoint.com.au/blog/investment-property-cash-flow-forecast-template | Instagram: 18394539235237516 | LinkedIn: urn:li:share:7537287825629818880 | Facebook: 496241900236188_122189519510645456
+2026-12-15 | blog | https://investorjoint.com.au/blog/claim-deductions-vacant-rental-property | Instagram: 18151791622572187 | LinkedIn: urn:li:share:7538374916228816897 | Facebook: 496241900236188_122189827928645456
