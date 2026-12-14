@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-14-rba-december-hold",
+  "source": "RBA Media Release 2026-33, Statement by the Monetary Policy Board: Monetary Policy Decision (8 Dec 2026)",
+  "sources": [
+    {
+      "title": "Statement by the Monetary Policy Board: Monetary Policy Decision (Media Release 2026-33)",
+      "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+      "date": "2026-12-08"
+    }
+  ],
+  "hook": {
+    "kicker": "Market update",
+    "line1": "The RBA held rates",
+    "accent": "at 4.85%.",
+    "sub": "Reserve Bank Monetary Policy Board decision, 8 December 2026."
+  },
+  "points": [
+    {
+      "title": "A unanimous hold",
+      "body": "The cash rate target stays at 4.85%, after rate rises earlier this year."
+    },
+    {
+      "title": "Inflation still elevated",
+      "body": "Above 3% for most of 2027, back in the 2\u20133% target band late in 2027."
+    },
+    {
+      "title": "Housing has weakened",
+      "body": "The RBA says the housing market and related activity have weakened significantly."
+    },
+    {
+      "title": "Unemployment rising",
+      "body": "Up a bit more than expected, and the RBA projects it will rise further."
+    }
+  ],
+  "outro": {
+    "line1": "Track every property",
+    "accent": "in one place.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "The Reserve Bank has left the cash rate unchanged at 4.85 per cent, at its meeting on the eighth of December.",
+    "The decision was unanimous, and it follows the increases in the cash rate target since the start of the year.",
+    "The Reserve Bank says inflation is still elevated. It expects it to stay above three per cent for most of 2027, returning to the two to three per cent target band late in 2027.",
+    "It also says the housing market and related activity have weakened significantly.",
+    "And unemployment has risen a bit more than expected, with the Reserve Bank projecting it will rise further.",
+    "Track every property in one place. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-14",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Monday market update: RBA December 2026 decision (8 Dec).",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav",
+    "vo-5.wav"
+  ],
+  "voice_name": "bf_emma"
+}
