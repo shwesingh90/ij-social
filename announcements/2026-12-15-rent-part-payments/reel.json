@@ -35,7 +35,7 @@
     "cta": "Your first property is free"
   },
   "publish_on": "2026-12-15",
-  "status": "ready",
+  "status": "posted",
   "features": [
     "U371",
     "U368",
@@ -45,24 +45,24 @@
   ],
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 17957278311324316"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "post 496241900236188_122189839970645456 (video 1927246598518080)"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok: video publishing scope not authorised; reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2 and allow video publishing"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video z-dQOQmng5Y (public)"
     },
     "linkedin": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "urn:li:share:7538418803685314561"
     }
   },
   "narration": [
