@@ -1,0 +1,20 @@
+Rent part payments are now live in InvestorJoint.
+
+A tenant pays half the rent on Friday and the rest next week. Mark the period paid and you stop chasing money you're still owed. Leave it unpaid and your records don't show what came in.
+
+Now you can record exactly what happened.
+
+What it does:
+1. When a payment is short, keep the rent period open as part paid, or mark it paid with a reason
+2. Add as many payments as it takes, each on its own date, by cash, bank transfer or BPAY
+3. Arrears and overdue reminders use the balance still owing, not the full rent
+4. One management fee per rent period, charged when the final payment comes in
+5. Rent recorded by mistake? Revert it with an emailed code. The rent period reopens, and you choose whether the owner and tenant are emailed. This works for rent you recorded by hand that hasn't been paid out to the owner yet
+
+Also new this week:
+• Rooming houses: send the next tenant's lease while the room is still occupied, as long as it starts after the current lease ends
+• Resend a portal invite to a client who has never signed in
+
+Your first property is free: investorjoint.com.au
+
+#PropertyManagement #PropTech #RentCollection #RealEstateAustralia

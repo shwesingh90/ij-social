@@ -1,0 +1,88 @@
+{
+  "slug": "2026-12-15-rent-part-payments",
+  "source": "ijapp backlog U371 (rent part payments, live and switched on 10 Dec 2026, ADR 96) and U368 (Revert rent, deployed 9 Dec 2026, no switch); runners-up U378/U381 (next lease for an occupied room, live 13 Dec) and U362 (resend portal invite, live 8 Dec)",
+  "hook": {
+    "kicker": "New: Part payments",
+    "line1": "Tenant paid",
+    "accent": "half the rent?",
+    "sub": "Rent part payments are now live in InvestorJoint."
+  },
+  "points": [
+    {
+      "title": "Keep the period open",
+      "body": "When a payment is short, keep it open as part paid, or mark it paid with a reason."
+    },
+    {
+      "title": "Every payment on its own date",
+      "body": "Add as many payments as it takes by cash, bank transfer or BPAY."
+    },
+    {
+      "title": "Chase only the balance",
+      "body": "Arrears and overdue reminders use what's still owing, not the full rent."
+    },
+    {
+      "title": "One management fee",
+      "body": "Charged once per rent period, when the final payment comes in."
+    },
+    {
+      "title": "Recorded by mistake? Revert it",
+      "body": "Confirm with an emailed code, and the rent period reopens."
+    }
+  ],
+  "outro": {
+    "line1": "Part paid.",
+    "accent": "Fully tracked.",
+    "cta": "Your first property is free"
+  },
+  "publish_on": "2026-12-15",
+  "status": "ready",
+  "features": [
+    "U371",
+    "U368",
+    "U378",
+    "U381",
+    "U362"
+  ],
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    },
+    "linkedin": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "narration": [
+    "Has a tenant ever paid you just half the rent? Rent part payments are now live in InvestorJoint.",
+    "When a payment comes in short, you choose. Keep the rent period open as part paid, or mark it as paid and give a reason.",
+    "Add as many payments as it takes, by cash, bank transfer or B PAY, each recorded on its own date.",
+    "Then chase only the balance. Arrears and overdue reminders use what's still owing, not the full rent.",
+    "There's just one management fee for each rent period, charged when the final payment comes in.",
+    "And if rent was recorded by mistake, you can revert it. Confirm with a code sent to your email, and the rent period reopens.",
+    "Part paid, fully tracked. Your first property is free, at InvestorJoint dot com dot A U."
+  ],
+  "notes": "Weekly run 15 Dec 2026. Held back: /trades and /pm marketplaces (live, but enquiry emails not yet confirmed received), online property reports (no real order or card payment yet), tradie workspace (not finished).",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav",
+    "vo-5.wav",
+    "vo-6.wav"
+  ],
+  "voice_name": "bf_emma"
+}
