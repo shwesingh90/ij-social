@@ -35,23 +35,23 @@
     "One house, every room sorted. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-16",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 17954820651084271"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 1176967178023969, post 496241900236188_122189961074645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: video publishing scope not authorised; reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2 and allow video publishing (not retried: same auth error)"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 7zoaxgvzeLg (public)"
     }
   },
   "notes": "Wednesday feature reel (no new listings since 2026-12-09): features.md row 3, Rooming houses.",
