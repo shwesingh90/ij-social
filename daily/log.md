@@ -48,3 +48,6 @@ One line per item, newest at the bottom:
 2026-12-10 | blog | https://investorjoint.com.au/blog/short-term-rental-regulations-by-state | Instagram: 18117678080174382 | LinkedIn: urn:li:share:7536564124214927360 | Facebook: 496241900236188_122189327654645456
 2026-12-12 | blog | https://investorjoint.com.au/blog/investment-property-cash-flow-forecast-template | Instagram: 18394539235237516 | LinkedIn: urn:li:share:7537287825629818880 | Facebook: 496241900236188_122189519510645456
 2026-12-15 | blog | https://investorjoint.com.au/blog/claim-deductions-vacant-rental-property | Instagram: 18151791622572187 | LinkedIn: urn:li:share:7538374916228816897 | Facebook: 496241900236188_122189827928645456
+
+2026-12-17 | blog | https://investorjoint.com.au/blog/can-landlord-refuse-pet-australian-rental | Instagram: 17997196272119185 | LinkedIn: urn:li:share:7539099530210820097 | Facebook: 496241900236188_122190021974645456
+2026-12-17 | listing | https://investorjoint.com.au/rent/qld/cranbrook-4814/4-brampton-avenue-73 | Instagram: 17917039434575409 | LinkedIn: urn:li:share:7539099966129160192 | Facebook: 496241900236188_122190022220645456
