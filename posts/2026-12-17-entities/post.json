@@ -2,7 +2,7 @@
   "slug": "2026-12-17-entities",
   "topic": "entities (trusts, companies, personal)",
   "publish_on": "2026-12-17",
-  "status": "ready",
+  "status": "posted",
   "instagram": {
     "slides": [
       "ig-1.jpg",
@@ -12,12 +12,14 @@
       "ig-5.jpg"
     ],
     "caption_file": "caption-instagram.txt",
-    "status": "ready"
+    "status": "posted",
+    "result": "media id 18383114269213936"
   },
   "linkedin": {
     "image": "li.jpg",
     "caption_file": "caption-linkedin.txt",
-    "status": "ready"
+    "status": "posted",
+    "result": "urn:li:share:7539087001581666305"
   },
   "facebook": {
     "photos": [
@@ -28,7 +30,8 @@
       "ig-5.jpg"
     ],
     "caption_file": "caption-linkedin.txt",
-    "status": "ready"
+    "status": "posted",
+    "result": "post id 496241900236188_122190018950645456"
   },
   "notes": "No screenshots in assets/, so the property list, property form and entity portfolios are simplified HTML mocks labelled 'Sample data' with generic values (Property 1-4, Sample Family Trust, Sample Pty Ltd, Own name)."
 }
