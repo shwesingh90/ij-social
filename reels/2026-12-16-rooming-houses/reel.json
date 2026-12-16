@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-16-rooming-houses",
+  "kind": "feature",
+  "source": "reels/features.md row 3 (Rooming houses)",
+  "hook": {
+    "kicker": "Rooming houses",
+    "line1": "Four tenants,",
+    "accent": "one messy lease?",
+    "sub": "Make each room its own rental in InvestorJoint."
+  },
+  "points": [
+    {
+      "title": "A lease for each room",
+      "body": "Every tenant gets a separate lease, under the one property."
+    },
+    {
+      "title": "Rent for each room",
+      "body": "Set and track each room's rent on its own."
+    },
+    {
+      "title": "Details for each room",
+      "body": "Type, furnishing, bathroom, features and availability."
+    }
+  ],
+  "outro": {
+    "line1": "One house,",
+    "accent": "every room sorted.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Four rooms, four tenants, and one messy lease? If you run a rooming house, InvestorJoint lets you make each room its own rental.",
+    "Start with the lease. Every tenant gets a separate one for their own room, all under the one property.",
+    "Then the rent. Set it and track it room by room, so each one stands on its own.",
+    "And keep the details for each room: the type, furnishing, bathroom, features, and whether it's available.",
+    "One house, every room sorted. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-16",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Wednesday feature reel (no new listings since 2026-12-09): features.md row 3, Rooming houses.",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav"
+  ],
+  "voice_name": "bf_emma"
+}
