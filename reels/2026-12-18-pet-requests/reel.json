@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-18-pet-requests",
+  "source": "https://investorjoint.com.au/blog/can-landlord-refuse-pet-australian-rental",
+  "hook": {
+    "kicker": "Pets in rentals",
+    "line1": "A pet request?",
+    "accent": "Rules changed.",
+    "sub": "Most states now require a valid reason to refuse a pet. Three things to know."
+  },
+  "points": [
+    {
+      "title": "A 'no pets' clause isn't enough",
+      "body": "Vic, the ACT, NSW, Qld and WA now require a valid reason to refuse a pet request."
+    },
+    {
+      "title": "Reply within the deadline",
+      "body": "14 days in Vic, Qld and WA, 21 days in NSW. In several states, silence counts as consent."
+    },
+    {
+      "title": "Refusals must fit the rules",
+      "body": "Think unsuitable premises or a strata by-law. Worry about wear and tear alone won't do."
+    }
+  ],
+  "outro": {
+    "line1": "Read the full guide",
+    "accent": "on our blog.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Tenant asked to keep a pet? In most states, you can no longer just say no. Here are three things to know.",
+    "A no pets clause in the lease isn't enough. Victoria, the A C T, New South Wales, Queensland and WA now require a valid reason to refuse.",
+    "Reply on time. It's fourteen days in Victoria, Queensland and WA, and twenty-one days in New South Wales. In several states, silence counts as consent.",
+    "Refusals have to fit the rules, like unsuitable premises or a strata by-law. A general worry about wear and tear won't do on its own.",
+    "Read the full guide on our blog. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-18",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Friday blog tip reel from the 15 Dec 2026 article on pet requests in Australian rentals.",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav"
+  ],
+  "voice_name": "bf_emma"
+}
