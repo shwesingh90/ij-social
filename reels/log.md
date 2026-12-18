@@ -10,3 +10,4 @@
 - 2026-12-11 short-stay-rules (blog tip): Instagram 18101926628119232; Facebook 496241900236188_122189454308645456; YouTube lBE76YCYfCo; TikTok failed (publishing scope not authorised)
 - 2026-12-14 rba-december-hold (market update, RBA decision 8 Dec 2026, cash rate held at 4.85%): Instagram 18112937615288403; Facebook 496241900236188_122189759468645456; YouTube VcE9-01C-3k; TikTok failed (publishing scope not authorised)
 - 2026-12-16 rooming-houses (feature, row 3; no new listings this week): Instagram 17954820651084271; Facebook 496241900236188_122189961074645456; YouTube 7zoaxgvzeLg; TikTok failed (publishing scope not authorised)
+- 2026-12-18 pet-requests (blog tip, 15 Dec 2026 pet rules article): Instagram 18141437728732632; Facebook 496241900236188_122190137222645456; YouTube qg07nLYfcFI; TikTok failed (publishing scope not authorised)

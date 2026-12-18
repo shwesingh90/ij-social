@@ -34,26 +34,26 @@
     "Read the full guide on our blog. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-18",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 18141437728732632"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 1030888896745721, post 496241900236188_122190137222645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: video publishing scope not authorised; reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2 and allow video publishing"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video qg07nLYfcFI"
     }
   },
-  "notes": "Friday blog tip reel from the 15 Dec 2026 article on pet requests in Australian rentals.",
+  "notes": "Friday blog tip reel from the 15 Dec 2026 article on pet requests in Australian rentals. Hook shortened to 'A pet request? Rules changed.' after stills showed the longer headline overlapping the subtitle.",
   "voice": [
     "vo-0.wav",
     "vo-1.wav",
