@@ -1,0 +1,83 @@
+{
+  "slug": "2026-12-21-household-wealth",
+  "source": "ABS, Australian National Accounts: Finance and Wealth, September 2026 (17 Dec 2026)",
+  "sources": [
+    {
+      "title": "Australian National Accounts: Finance and Wealth, September 2026",
+      "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-finance-and-wealth/latest-release",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Household wealth falls 1.4% in the September quarter (media release)",
+      "url": "https://www.abs.gov.au/media-centre/media-releases/household-wealth-falls-14-september-quarter",
+      "date": "2026-12-17"
+    }
+  ],
+  "hook": {
+    "kicker": "Market update",
+    "line1": "Household wealth fell",
+    "accent": "by $268 billion.",
+    "sub": "ABS figures for the September quarter 2026, released 17 December."
+  },
+  "points": [
+    {
+      "title": "Property drove the fall",
+      "body": "Household land and dwellings fell 3.0% in value, down $378.9 billion."
+    },
+    {
+      "title": "Almost every market",
+      "body": "Only the Northern Territory avoided a fall in property prices."
+    },
+    {
+      "title": "Super and savings grew",
+      "body": "Super reserves rose $50.1 billion and household deposits rose $66.2 billion."
+    },
+    {
+      "title": "Borrowing slowed",
+      "body": "Households borrowed $32.6 billion, as housing market activity moderated."
+    }
+  ],
+  "outro": {
+    "line1": "Track every property",
+    "accent": "in one place.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Australian households lost 268 billion dollars in wealth in the September quarter, and property was the reason.",
+    "New Bureau of Statistics figures show the value of household land and dwellings dropped three per cent. That's 378.9 billion dollars.",
+    "Property prices fell in every state and territory, except the Northern Territory.",
+    "Super and savings softened the blow. Super reserves rose 50.1 billion dollars, and household deposits rose 66.2 billion.",
+    "Borrowing slowed too. Households borrowed 32.6 billion dollars, as housing market activity moderated.",
+    "Track every property in one place. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-21",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Monday market update: ABS Finance and Wealth, September quarter 2026.",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav",
+    "vo-5.wav"
+  ],
+  "voice_name": "bf_emma"
+}
