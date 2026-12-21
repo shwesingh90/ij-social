@@ -51,23 +51,23 @@
     "Track every property in one place. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-21",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 17891764602500766"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 1845043533462784, post 496241900236188_122190403154645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: video publishing scope not authorised; reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2 and allow video publishing (not retried: same auth error)"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video GSFELiW6kKk"
     }
   },
   "notes": "Monday market update: ABS Finance and Wealth, September quarter 2026.",
