@@ -44,30 +44,30 @@
     "Every cycle, planned ahead. Your first property is free, at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-22",
-  "status": "ready",
+  "status": "posted",
   "features": [
     "U388"
   ],
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 17882641554565793"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "post 496241900236188_122190471176645456 (video 2367570494106876)"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok: video publishing scope not authorised; reconnect at https://onboard.windsor.ai/app/tiktok_organic_v2 and allow video publishing"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 5h1_E5m8xBg (public)"
     },
     "linkedin": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "urn:li:share:7540955512306237440"
     }
   },
   "notes": "Weekly run 22 Dec 2026. No runners-up qualified. Held back: Leases list Rent Frequency and Collected columns (no deploy note), tenant portal rent-table and overdue fixes and the 21 Dec bug-fix merge (deploy not verified on prod, and fixes), report order page (not deployed).",
