@@ -1,0 +1,84 @@
+{
+  "slug": "2026-12-22-statement-day-deductions",
+  "source": "ijapp backlog U388 (deductions settle when the owner statement is generated, choose the settlement rent cycle, Upcoming Cycles card with projected management fee; deployed to prod 18 Dec 2026, no switch, ADR 98)",
+  "hook": {
+    "kicker": "New: Upcoming Cycles",
+    "line1": "Late bill?",
+    "accent": "Same statement.",
+    "sub": "Raise it before statement day and it is taken in that owner statement."
+  },
+  "points": [
+    {
+      "title": "Rent records only rent",
+      "body": "For rent you record yourself, invoices, bills and deductions wait for the owner statement."
+    },
+    {
+      "title": "Raised late? Still included",
+      "body": "Anything raised before you generate the statement is taken in that statement."
+    },
+    {
+      "title": "Pick the rent cycle",
+      "body": "Choose which upcoming rent cycle a bill or deduction comes out of."
+    },
+    {
+      "title": "See the next cycle",
+      "body": "Rent, less fees and deductions, equals what goes to the owner."
+    },
+    {
+      "title": "Management fee projected",
+      "body": "Each cycle on the schedule shows the fee, or tells you none is set."
+    }
+  ],
+  "outro": {
+    "line1": "Every cycle.",
+    "accent": "Planned ahead.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Raised a bill on statement day? It now makes that owner statement. Here's what's new for property managers in InvestorJoint.",
+    "For rent you record yourself, recording rent now only records rent. Invoices, bills and deductions wait for the owner statement.",
+    "So anything you raise before you generate the statement is taken in that statement, not left for next time.",
+    "You can also choose which upcoming rent cycle a bill or deduction comes out of.",
+    "The Upcoming Cycles card shows the next cycle at a glance: rent, less fees and deductions, equals what goes to the owner.",
+    "And the schedule shows the projected management fee for every cycle, or tells you when no fee is set.",
+    "Every cycle, planned ahead. Your first property is free, at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-22",
+  "status": "ready",
+  "features": [
+    "U388"
+  ],
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    },
+    "linkedin": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Weekly run 22 Dec 2026. No runners-up qualified. Held back: Leases list Rent Frequency and Collected columns (no deploy note), tenant portal rent-table and overdue fixes and the 21 Dec bug-fix merge (deploy not verified on prod, and fixes), report order page (not deployed).",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav",
+    "vo-5.wav",
+    "vo-6.wav"
+  ],
+  "voice_name": "bf_emma"
+}

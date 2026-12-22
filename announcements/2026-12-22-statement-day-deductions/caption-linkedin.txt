@@ -1,0 +1,16 @@
+Owner statements now take the bills you raised right up to statement day.
+
+Raising an invoice just before generating owner statements is common practice. But if bills come out when rent is recorded, a late one misses this period's statement and waits for the next.
+
+For rent you record yourself, InvestorJoint now takes invoices, bills and deductions when you generate the owner statement.
+
+What's new:
+1. Recording rent only records rent. Invoices, bills and deductions stay queued until the statement
+2. Anything raised before you generate the statement is taken in that statement
+3. Choose which upcoming rent cycle a bill or deduction comes out of
+4. The Upcoming Cycles card shows the next cycle at a glance: rent, less fees and deductions, equals what goes to the owner
+5. The schedule shows the projected management fee for each cycle, or tells you when no fee is set
+
+Your first property is free: investorjoint.com.au
+
+#PropertyManagement #PropTech #OwnerStatements #RealEstateAustralia
