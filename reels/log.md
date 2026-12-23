@@ -12,3 +12,4 @@
 - 2026-12-16 rooming-houses (feature, row 3; no new listings this week): Instagram 17954820651084271; Facebook 496241900236188_122189961074645456; YouTube 7zoaxgvzeLg; TikTok failed (publishing scope not authorised)
 - 2026-12-18 pet-requests (blog tip, 15 Dec 2026 pet rules article): Instagram 18141437728732632; Facebook 496241900236188_122190137222645456; YouTube qg07nLYfcFI; TikTok failed (publishing scope not authorised)
 - 2026-12-21 household-wealth (market update, ABS Finance and Wealth Sep qtr 2026, released 17 Dec 2026): Instagram 17891764602500766; Facebook 496241900236188_122190403154645456; YouTube GSFELiW6kKk; TikTok failed (publishing scope not authorised)
+- 2026-12-23 new-rentals (1 listing, Cranbrook QLD rooms): YouTube eGp1ScBoKzE; Instagram + Facebook failed (Meta session invalidated, reconnect in Windsor); TikTok failed (publishing scope not authorised)

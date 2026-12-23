@@ -35,23 +35,23 @@
     "Like it? Enquire today at InvestorJoint dot com dot A U, slash rent."
   ],
   "publish_on": "2026-12-23",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "Instagram: Meta session invalidated (password change or security reset); reconnect Instagram/Facebook in Windsor. Not posted — retry on next run"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "Facebook: Meta session invalidated (password change or security reset); reconnect Instagram/Facebook in Windsor. Not posted — retry on next run"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "TikTok refused: video publishing scope not authorised; reconnect TikTok Organic in Windsor and allow video publishing"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video eGp1ScBoKzE"
     }
   },
   "voice": [
@@ -59,5 +59,6 @@
     "vo-1.wav",
     "vo-2.wav"
   ],
-  "voice_name": "bf_emma"
+  "voice_name": "bf_emma",
+  "notes": "Wednesday new-rentals reel (1 listing, Cranbrook QLD rooms). Instagram and Facebook failed: Meta access token invalidated; needs reconnecting in Windsor, then IG/FB can be posted from this folder."
 }
