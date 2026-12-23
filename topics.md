@@ -12,7 +12,7 @@ Shwe can reorder rows, add new ones, or drop a folder with `"status": "ready"` i
 | 4 | Leases in one place | Every lease against its property and tenant, start dates and status, linked to rent and inspections | done: 2026-12-03-leases |
 | 5 | Work orders | Log a maintenance job against a property, track it to done | done: 2026-12-10-work-orders |
 | 6 | Entities (trusts, companies, personal) | Hold properties under the right entity and see each entity's portfolio | done: 2026-12-17-entities |
-| 7 | Built-in e-signing | Send leases and documents for signature from inside InvestorJoint | todo |
+| 7 | Built-in e-signing | Send leases and documents for signature from inside InvestorJoint | done: 2026-12-24-e-signing |
 | 8 | First property free | Why try it: your first property is free; what you can set up on day one (property, entity, lease, rent, inspections) | todo |
 | 9 | Developers / API access | investorjoint.com.au/developers: test account, build against your own data | todo |
 | 10 | Zoho Sign as a signing option | Choose built-in e-sign or Zoho Sign when creating an envelope | confirm |

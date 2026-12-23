@@ -2,7 +2,7 @@
   "slug": "2026-12-24-e-signing",
   "topic": "built-in e-signing",
   "publish_on": "2026-12-24",
-  "status": "ready",
+  "status": "partial",
   "instagram": {
     "slides": [
       "ig-1.jpg",
@@ -12,12 +12,14 @@
       "ig-5.jpg"
     ],
     "caption_file": "caption-instagram.txt",
-    "status": "pending"
+    "status": "failed",
+    "result": "Windsor: Instagram access token invalidated (password change or Facebook security reset); reconnect Instagram in Windsor.ai"
   },
   "linkedin": {
     "image": "li.jpg",
     "caption_file": "caption-linkedin.txt",
-    "status": "pending"
+    "status": "posted",
+    "result": "urn:li:share:7541623819996880896"
   },
   "facebook": {
     "photos": [
@@ -28,7 +30,8 @@
       "ig-5.jpg"
     ],
     "caption_file": "caption-linkedin.txt",
-    "status": "pending"
+    "status": "failed",
+    "result": "Windsor: no facebook_organic account selected for this Windsor login; select the Investor Joint Page at onboard.windsor.ai?datasource=facebook_organic"
   },
-  "notes": "No screenshots in assets/, so the send-for-signature screen is a simplified HTML mock labelled 'Sample data' with generic values (Lease agreement \u00b7 Property 1, Tenant J. Nguyen, Landlord You)."
+  "notes": "No screenshots in assets/, so the send-for-signature screen is a simplified HTML mock labelled 'Sample data' with generic values (Lease agreement \u00b7 Property 1, Tenant J. Nguyen, Landlord You). Instagram and Facebook failed on Windsor sign-in/account setup (tried once, retried once after 60s); images and captions are ready to repost once reconnected."
 }
