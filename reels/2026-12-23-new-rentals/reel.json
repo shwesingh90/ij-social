@@ -1,0 +1,63 @@
+{
+  "slug": "2026-12-23-new-rentals",
+  "kind": "listings",
+  "source": "daily/ listing posts: https://investorjoint.com.au/rent/qld/cranbrook-4814/4-brampton-avenue-73",
+  "hook": {
+    "kicker": "New rentals",
+    "line1": "Fresh rentals,",
+    "accent": "just listed.",
+    "sub": "1 new rental on InvestorJoint this week."
+  },
+  "points": [
+    {
+      "photo": "listing-1.jpg",
+      "tag": "Furnished rooms · QLD",
+      "title": "Cranbrook",
+      "body": "$200–350/week per room",
+      "url": "https://investorjoint.com.au/rent/qld/cranbrook-4814/4-brampton-avenue-73",
+      "beds": 7,
+      "baths": 1,
+      "parking": 2
+    }
+  ],
+  "outro": {
+    "line1": "Like it?",
+    "accent": "Enquire today.",
+    "cta": "Browse rentals",
+    "url": "investorjoint.com.au/rent"
+  },
+  "listings": [
+    "https://investorjoint.com.au/rent/qld/cranbrook-4814/4-brampton-avenue-73"
+  ],
+  "narration": [
+    "Looking for a rental? Here is the newest listing on InvestorJoint this week.",
+    "In Cranbrook, Queensland: furnished rooms with bills included, from two hundred to three hundred and fifty dollars a week per room.",
+    "Like it? Enquire today at InvestorJoint dot com dot A U, slash rent."
+  ],
+  "publish_on": "2026-12-23",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav"
+  ],
+  "voice_name": "bf_emma"
+}
