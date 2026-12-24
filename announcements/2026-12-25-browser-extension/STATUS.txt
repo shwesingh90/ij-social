@@ -1,0 +1,7 @@
+25 Dec 2026, posted on Shwe's instruction.
+YouTube: public, https://www.youtube.com/watch?v=Ha1CiG2RXLA
+LinkedIn: posted (square.mp4), urn:li:ugcPost:7541861704045969408
+Instagram: failed, access token invalid after password change (reconnect in Windsor.ai)
+Facebook: not posted, same cause
+TikTok: failed, video-publishing permission not granted
+At posting: Chrome store was on 0.1.0 and there was no Firefox listing. Add the Firefox link to the descriptions when live.

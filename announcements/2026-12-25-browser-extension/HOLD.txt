@@ -1,1 +1,0 @@
-HOLD: do not post publicly until Chrome 0.5.3 and the Firefox add-on are live (checked 25 Dec 2026: Chrome store 0.1.0, no Firefox listing). Deliberately no reel.json, so the scheduled task skips this folder.
