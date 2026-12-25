@@ -1,0 +1,65 @@
+{
+  "slug": "2026-12-25-bare-trusts",
+  "source": "https://investorjoint.com.au/blog/what-is-a-bare-trust-property",
+  "hook": {
+    "kicker": "SMSF property",
+    "line1": "SMSF loan?",
+    "accent": "Bare trusts.",
+    "sub": "Why SMSF property loans use a bare trust, in three quick points."
+  },
+  "points": [
+    {
+      "title": "Two owners on paper",
+      "body": "The bare trustee is on the title. Your SMSF owns it in substance and collects the rent."
+    },
+    {
+      "title": "Why SMSF loans need one",
+      "body": "A fund can only borrow if the asset is held on trust, apart from the fund, until repaid."
+    },
+    {
+      "title": "For tax, the fund is the owner",
+      "body": "Rent and deductions go in the SMSF's return, not the holding trustee's."
+    }
+  ],
+  "outro": {
+    "line1": "Read the full guide",
+    "accent": "on our blog.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Buying property in your super fund with a loan? You'll meet a bare trust. Here's why, in three quick points.",
+    "There are two owners on paper. The bare trustee's name is on the title, but your S M S F owns the property in substance and collects the rent.",
+    "Why do these loans need one? Super law lets a fund borrow only if the property is held on trust, separate from the fund, until the loan is repaid.",
+    "For tax, the fund is the owner. Rent and deductions go in the fund's return, and the holding trustee doesn't usually lodge its own.",
+    "Read the full guide on our blog. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-25",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Friday blog tip reel from the 22 Dec 2026 article on bare trusts and SMSF loans. Hook shortened to 'SMSF loan? Bare trusts.' after stills showed the longer headline overlapping the subtitle.",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav"
+  ],
+  "voice_name": "bf_emma"
+}
