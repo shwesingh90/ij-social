@@ -13,3 +13,4 @@
 - 2026-12-18 pet-requests (blog tip, 15 Dec 2026 pet rules article): Instagram 18141437728732632; Facebook 496241900236188_122190137222645456; YouTube qg07nLYfcFI; TikTok failed (publishing scope not authorised)
 - 2026-12-21 household-wealth (market update, ABS Finance and Wealth Sep qtr 2026, released 17 Dec 2026): Instagram 17891764602500766; Facebook 496241900236188_122190403154645456; YouTube GSFELiW6kKk; TikTok failed (publishing scope not authorised)
 - 2026-12-23 new-rentals (1 listing, Cranbrook QLD rooms): YouTube eGp1ScBoKzE; Instagram + Facebook failed (Meta session invalidated, reconnect in Windsor); TikTok failed (publishing scope not authorised)
+- 2026-12-25 bare-trusts (blog tip, 22 Dec 2026 bare trust / SMSF loans article): Instagram 18022864526959982; Facebook 496241900236188_122190756056645456; YouTube failed (Windsor daily upload limit already used, retry next run); TikTok not connected

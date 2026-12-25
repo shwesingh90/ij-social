@@ -34,23 +34,23 @@
     "Read the full guide on our blog. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-25",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 18022864526959982"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 1753193553059504, post 496241900236188_122190756056645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "not_connected",
+      "result": "no TikTok account returned by get_connectors"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "Windsor daily YouTube upload limit (1/day on free plan) already used today; retry on next run"
     }
   },
   "notes": "Friday blog tip reel from the 22 Dec 2026 article on bare trusts and SMSF loans. Hook shortened to 'SMSF loan? Bare trusts.' after stills showed the longer headline overlapping the subtitle.",
