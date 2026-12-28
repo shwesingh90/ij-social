@@ -46,23 +46,23 @@
     "Track every property in one place. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-28",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 18101184614396172"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 3672520792911495, post 496241900236188_122191036244645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "not_connected",
+      "result": "no TikTok account returned by get_connectors"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "Windsor's daily YouTube upload capacity used up (resets midnight Pacific); retried once after 60 s, same error; retry next run"
     }
   },
   "notes": "Monday market update: RBA minutes of the December 2026 meeting, released 22 Dec 2026.",
