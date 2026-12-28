@@ -1,0 +1,78 @@
+{
+  "slug": "2026-12-28-rba-minutes",
+  "source": "RBA, Minutes of the Monetary Policy Board Meeting, 7 and 8 December 2026 (released 22 Dec 2026)",
+  "sources": [
+    {
+      "title": "Minutes of the Monetary Policy Board Meeting, 7 and 8 December 2026",
+      "url": "https://rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html",
+      "date": "2026-12-22"
+    }
+  ],
+  "hook": {
+    "kicker": "Market update",
+    "line1": "RBA minutes:",
+    "accent": "held at 4.85%.",
+    "sub": "Minutes of the 7–8 December 2026 meeting, released 22 December."
+  },
+  "points": [
+    {
+      "title": "Prices falling faster",
+      "body": "Established housing prices had continued to decline more quickly than expected."
+    },
+    {
+      "title": "Fewer new home loans",
+      "body": "New housing loan commitments fell further in October, and housing credit growth slowed."
+    },
+    {
+      "title": "Unemployment at 4.9%",
+      "body": "The unemployment rate had risen to 4.9 per cent in October."
+    },
+    {
+      "title": "Ready to move either way",
+      "body": "The Board stressed being ready to adjust policy in either direction."
+    }
+  ],
+  "outro": {
+    "line1": "Track every property",
+    "accent": "in one place.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "The Reserve Bank's December minutes are out. The Board voted unanimously to keep the cash rate at 4.85 per cent.",
+    "The minutes say established housing prices had continued to decline more quickly than expected.",
+    "New housing loan commitments fell further in October, and housing credit growth slowed, after rate rises and recent tax changes.",
+    "Unemployment had risen to 4.9 per cent in October, while inflation remained high and broadly based.",
+    "Looking to 2027, the Board said it is ready to adjust the cash rate in either direction, if that's required.",
+    "Track every property in one place. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-28",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Monday market update: RBA minutes of the December 2026 meeting, released 22 Dec 2026.",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav",
+    "vo-5.wav"
+  ],
+  "voice_name": "bf_emma"
+}
