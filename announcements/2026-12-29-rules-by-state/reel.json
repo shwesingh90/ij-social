@@ -44,34 +44,34 @@
     "Every state, in one place. Your first property is free, at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-29",
-  "status": "ready",
+  "status": "posted",
   "features": [
     "U478",
     "U482"
   ],
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 17953265220377269"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "post 496241900236188_122191113212645456 (video 2049958362343192)"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "not_connected",
+      "result": "no TikTok account selected in Windsor.ai (deselected 25 Dec 2026 at Shwe's request)"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video sRyAgBOn4Mg (public)"
     },
     "linkedin": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "urn:li:share:7543493012392271872"
     }
   },
-  "notes": "Weekly run 29 Dec 2026. Runners-up on LinkedIn: All Reports for investors with the Occupancy Statement (U490), one-click actions on notifications (U414), email signatures, undo send and one-click unsubscribe in the inbox (U434; out-of-office reply left out, it ships off).",
+  "notes": "Weekly run 29 Dec 2026. Runners-up on LinkedIn: All Reports for investors with the Occupancy Statement (U490), one-click actions on notifications (U414), email signatures, undo send and one-click unsubscribe in the inbox (U434; out-of-office reply left out, it ships off). Held back as not confirmed live for customers: out-of-office reply (ships off), multiple payout destinations per entity (in progress), mobile app inbox (not deployed), property manager marketplace (backlog says ships dark), 2026-27 land tax calculator rates (no deploy note). Browser extension already posted 25 Dec.",
   "voice": [
     "vo-0.wav",
     "vo-1.wav",
