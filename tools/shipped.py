@@ -19,7 +19,10 @@ for h in b.get('history', []):
     d = h.get('d', '')
     if not (since <= d <= until):
         continue
-    for iid in re.findall(r'U\d+', h.get('items', '') or ''):
+    raw = h.get('items', '') or ''
+    if isinstance(raw, list):
+        raw = ' '.join(str(x) for x in raw)
+    for iid in re.findall(r'U\d+', str(raw)):
         it = items.get(iid, {})
         e = out.setdefault(iid, {
             'id': iid, 'title': it.get('title', ''), 'status': it.get('status', ''), 'epic': it.get('epic', ''),

@@ -1,0 +1,85 @@
+{
+  "slug": "2026-12-29-rules-by-state",
+  "source": "ijapp backlog U478 + U482 (Compliance > Rules by state: personalised per-state guide for property managers and investors covering bond, rent increases, inspections and entry, safety checks, renewals, disputes, urgent repairs, condition reports, ending a tenancy, and trust duties for managers in NSW/VIC/QLD; deployed to prod 28 Dec 2026, no switch, Compliance CLAUDE.md)",
+  "hook": {
+    "kicker": "New: Rules by state",
+    "line1": "Rentals in two states?",
+    "accent": "One page.",
+    "sub": "The rules for every state you own or manage in, under Compliance."
+  },
+  "points": [
+    {
+      "title": "Opens on your states",
+      "body": "It starts with the states your properties are in. Add any other state when you need it."
+    },
+    {
+      "title": "Bonds and rent increases",
+      "body": "Bond holder, cap and lodgement deadline. Rent increase notice, how often, and the form."
+    },
+    {
+      "title": "Entry, safety, renewals",
+      "body": "Inspection and entry rules, the safety checks InvestorJoint tracks, renewals and disputes."
+    },
+    {
+      "title": "Repairs and ending a tenancy",
+      "body": "Urgent repairs, condition reports and the notice to end a tenancy, state by state."
+    },
+    {
+      "title": "Trust duties for managers",
+      "body": "Property managers also see trust accounting duties for NSW, VIC and QLD."
+    }
+  ],
+  "outro": {
+    "line1": "Every state.",
+    "accent": "One place.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Own or manage rentals in more than one state? Keeping track of the rules just got easier. Meet Rules by state, new in InvestorJoint.",
+    "It opens on the states your properties are in, and you can add any other state whenever you need it.",
+    "For each state, see who holds the bond, the cap and the lodgement deadline, plus rent increase notice, how often, and the form.",
+    "It also covers inspections and entry, the safety checks InvestorJoint tracks, renewals and disputes.",
+    "And it explains urgent repairs, condition reports and the notice needed to end a tenancy, state by state.",
+    "Property managers also see the trust accounting duties for New South Wales, Victoria and Queensland.",
+    "Every state, in one place. Your first property is free, at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-29",
+  "status": "ready",
+  "features": [
+    "U478",
+    "U482"
+  ],
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    },
+    "linkedin": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Weekly run 29 Dec 2026. Runners-up on LinkedIn: All Reports for investors with the Occupancy Statement (U490), one-click actions on notifications (U414), email signatures, undo send and one-click unsubscribe in the inbox (U434; out-of-office reply left out, it ships off).",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav",
+    "vo-5.wav",
+    "vo-6.wav"
+  ],
+  "voice_name": "bf_emma"
+}

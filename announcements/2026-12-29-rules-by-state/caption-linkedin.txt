@@ -1,0 +1,23 @@
+Rentals in more than one state means more than one set of rules.
+
+Bond lodgement deadlines, rent increase notices, entry rules and notice periods all differ from state to state. Looking each one up again, for each property, takes time.
+
+InvestorJoint now has Rules by state, under Compliance, for property managers and investors. It opens on the states your properties are in.
+
+For each state:
+1. Bonds: who holds the bond, the cap and the lodgement deadline
+2. Rent increases: the notice, how often, the form and what the notice must state
+3. Inspections and entry, the safety checks InvestorJoint tracks, renewals and disputes
+4. Urgent repairs, condition reports and the notice to end a tenancy
+5. For property managers, trust accounting duties for NSW, VIC and QLD
+
+It is a reference guide with links to the official sites, so always check the current law before you act.
+
+Also new this week:
+• Investors get an All Reports page, with an Occupancy Statement for each property as PDF or CSV
+• One-click actions on notifications: archive an email or mark a reminder done from the bell
+• Email: saved signatures, undo send and one-click unsubscribe
+
+Your first property is free: investorjoint.com.au
+
+#PropertyManagement #PropTech #RealEstateAustralia #PropertyInvesting
