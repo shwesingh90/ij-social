@@ -15,3 +15,4 @@
 - 2026-12-23 new-rentals (1 listing, Cranbrook QLD rooms): YouTube eGp1ScBoKzE; Instagram + Facebook failed (Meta session invalidated, reconnect in Windsor); TikTok failed (publishing scope not authorised)
 - 2026-12-25 bare-trusts (blog tip, 22 Dec 2026 bare trust / SMSF loans article): Instagram 18022864526959982; Facebook 496241900236188_122190756056645456; YouTube failed (Windsor daily upload limit already used, retry next run); TikTok not connected
 - 2026-12-28 rba-minutes (market update, RBA minutes of 7–8 Dec 2026 meeting, released 22 Dec 2026): Instagram 18101184614396172; Facebook 496241900236188_122191036244645456; YouTube failed (Windsor daily upload capacity used up, retry next run); TikTok not connected
+- 2026-12-30 leases (feature, row 4; no new listings this week): Instagram 17943329952216680; Facebook 496241900236188_122191234238645456; YouTube failed (Windsor free plan weekly upload limit of 1 already used, resets Monday); TikTok not connected

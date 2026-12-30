@@ -35,23 +35,23 @@
     "Every lease, right where it belongs. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2026-12-30",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 17943329952216680"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 1488688736761105, post 496241900236188_122191234238645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "not_connected",
+      "result": "no TikTok account in get_connectors"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "Windsor free plan weekly YouTube upload limit (1/week) used; resets Monday midnight Pacific. Not retried."
     }
   },
   "notes": "Wednesday feature reel (no new listings since 2026-12-23): features.md row 4, Leases in one place.",
