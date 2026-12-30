@@ -1,0 +1,66 @@
+{
+  "slug": "2026-12-30-leases",
+  "kind": "feature",
+  "source": "reels/features.md row 4 (Leases in one place)",
+  "hook": {
+    "kicker": "Leases",
+    "line1": "Lost a lease?",
+    "accent": "Stop digging.",
+    "sub": "Keep every lease with its property and tenant in InvestorJoint."
+  },
+  "points": [
+    {
+      "title": "Tied to property and tenant",
+      "body": "Every lease sits against the property it covers and the tenant on it."
+    },
+    {
+      "title": "Start date and status",
+      "body": "See when each lease started and where it stands, at a glance."
+    },
+    {
+      "title": "Linked to rent and inspections",
+      "body": "Rent and inspections stay tied to the lease they belong to."
+    }
+  ],
+  "outro": {
+    "line1": "Every lease,",
+    "accent": "right where it belongs.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Lost a lease again? Stop digging through folders. InvestorJoint keeps every lease with its property and its tenant.",
+    "Each lease sits against the property it covers and the tenant who's on it, so nothing floats around on its own.",
+    "You can see when each lease started and where it stands, all at a glance.",
+    "And your rent and inspections stay tied to the lease they belong to.",
+    "Every lease, right where it belongs. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2026-12-30",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Wednesday feature reel (no new listings since 2026-12-23): features.md row 4, Leases in one place.",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav"
+  ],
+  "voice_name": "bf_emma"
+}
