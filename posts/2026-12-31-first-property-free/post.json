@@ -2,7 +2,7 @@
   "slug": "2026-12-31-first-property-free",
   "topic": "first property free",
   "publish_on": "2026-12-31",
-  "status": "ready",
+  "status": "posted",
   "instagram": {
     "slides": [
       "ig-1.jpg",
@@ -12,14 +12,14 @@
       "ig-5.jpg"
     ],
     "caption_file": "caption-instagram.txt",
-    "status": "pending",
-    "result": ""
+    "status": "posted",
+    "result": "media id 18134632687882282"
   },
   "linkedin": {
     "image": "li.jpg",
     "caption_file": "caption-linkedin.txt",
-    "status": "pending",
-    "result": ""
+    "status": "posted",
+    "result": "urn:li:share:7544160793668263937"
   },
   "facebook": {
     "photos": [
@@ -30,8 +30,8 @@
       "ig-5.jpg"
     ],
     "caption_file": "caption-linkedin.txt",
-    "status": "pending",
-    "result": ""
+    "status": "posted",
+    "result": "496241900236188_122191302746645456"
   },
   "notes": "No screenshots in assets/, so the day-one setup and rent screens are simplified HTML mocks labelled 'Sample data' with generic values (Property 1, Family trust, Tenant J. Nguyen, $520 pw)."
 }
