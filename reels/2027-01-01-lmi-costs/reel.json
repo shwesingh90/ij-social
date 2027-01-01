@@ -34,23 +34,23 @@
     "Read the full guide on our blog. Your first property is free at InvestorJoint dot com dot A U."
   ],
   "publish_on": "2027-01-01",
-  "status": "ready",
+  "status": "posted",
   "platforms": {
     "instagram": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "media id 18591250312073709"
     },
     "facebook": {
-      "status": "todo",
-      "result": ""
+      "status": "posted",
+      "result": "video 1848238820638596, post 496241900236188_122191440008645456"
     },
     "tiktok": {
-      "status": "todo",
-      "result": ""
+      "status": "not_connected",
+      "result": "no TikTok account returned by get_connectors"
     },
     "youtube": {
-      "status": "todo",
-      "result": ""
+      "status": "failed",
+      "result": "Windsor free plan weekly YouTube upload limit (1/week) already used; resets Monday midnight Pacific; retry next run"
     }
   },
   "notes": "Friday blog tip reel from the 26 Dec 2026 article on lenders mortgage insurance costs for investment property.",
