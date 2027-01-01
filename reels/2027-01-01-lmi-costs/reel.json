@@ -1,0 +1,65 @@
+{
+  "slug": "2027-01-01-lmi-costs",
+  "source": "https://investorjoint.com.au/blog/lenders-mortgage-insurance-investment-property-cost",
+  "hook": {
+    "kicker": "LMI",
+    "line1": "Under 20% deposit?",
+    "accent": "Meet LMI.",
+    "sub": "What lenders mortgage insurance means for investors, in three quick points."
+  },
+  "points": [
+    {
+      "title": "It protects the lender, not you",
+      "body": "A one-off premium, usually required when you borrow more than 80% of the value."
+    },
+    {
+      "title": "It climbs sharply with LVR",
+      "body": "Roughly 0.3% to 1% of the loan at 80 to 85% LVR, and 2.5% to 4.5% at 90 to 95%."
+    },
+    {
+      "title": "Deducted over five years",
+      "body": "On an investment loan it's generally a borrowing expense, not part of the cost base."
+    }
+  ],
+  "outro": {
+    "line1": "Read the full guide",
+    "accent": "on our blog.",
+    "cta": "Your first property is free"
+  },
+  "narration": [
+    "Buying an investment property with less than a twenty per cent deposit? You'll likely pay L M I. Here's what it means, in three quick points.",
+    "First, it protects the lender, not you. It's a one-off premium, usually required when you borrow more than eighty per cent of the property's value.",
+    "Second, it climbs sharply. Roughly nought point three to one per cent of the loan at eighty to eighty-five per cent, and two and a half to four and a half per cent at ninety to ninety-five.",
+    "Third, on an investment loan it's generally a borrowing expense, deducted over five years, and it isn't part of the property's cost base.",
+    "Read the full guide on our blog. Your first property is free at InvestorJoint dot com dot A U."
+  ],
+  "publish_on": "2027-01-01",
+  "status": "ready",
+  "platforms": {
+    "instagram": {
+      "status": "todo",
+      "result": ""
+    },
+    "facebook": {
+      "status": "todo",
+      "result": ""
+    },
+    "tiktok": {
+      "status": "todo",
+      "result": ""
+    },
+    "youtube": {
+      "status": "todo",
+      "result": ""
+    }
+  },
+  "notes": "Friday blog tip reel from the 26 Dec 2026 article on lenders mortgage insurance costs for investment property.",
+  "voice": [
+    "vo-0.wav",
+    "vo-1.wav",
+    "vo-2.wav",
+    "vo-3.wav",
+    "vo-4.wav"
+  ],
+  "voice_name": "bf_emma"
+}
